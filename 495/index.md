@@ -10,5 +10,5 @@ puis effectuer les étapes suivantes :__
 ````
 __Vous devez répéter les étapes a, b et c jusqu'à obtenir un nombre N identique au précédent.__  
 
-Dans votre navigateur, valider l'adresse  ```https://lsc72.github.io/indien/495/P```  
-en remplaçant P par la valeur de N.
+Dans votre navigateur, valider l'adresse  ```https://lsc72.github.io/indien/495/N```  
+en remplaçant N par sa valeur.
